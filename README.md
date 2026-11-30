@@ -546,3 +546,7 @@ Common financial crime and misconduct typologies relevant to detection, monitori
 - Egmont Group - International cooperation, standards and knowledge resources for Financial Intelligence Units (FIUs). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://egmontgroup.org/)
 
 - Egmont Group Core Documents - Principles and operational guidance supporting cooperation and information exchange between FIUs. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://egmontgroup.org/resource_type/core-documents/)
+
+## Interview Preparation
+
+- Fraud, Risk & AML Interview Question Bank - 909 de-duplicated interview questions reported by candidates for fraud, risk and AML roles (analyst to head-of), classified by seniority tier and domain, with model answers. Free, no signup. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://fraud-interview-bank.pages.dev)
