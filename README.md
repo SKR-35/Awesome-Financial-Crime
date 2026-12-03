@@ -129,6 +129,8 @@ Commercial tools are useful for discovery:
 
 - watchlist-diff - Dated log of OFAC SDN/Non-SDN list changes converted into regression fixtures (new aliases, transliterations, native-script forms) for name-matching and screening systems. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/RishabhPande/watchlist-diff)
 
+- Firecrawl Alexandria Sanctions & Compliance - Search the OFAC, UN Security Council, UK FCDO and EU sanctions lists through one Firecrawl API key, over MCP, CLI or API, billed per call in Firecrawl credits. [![Website](https://img.shields.io/badge/Website-Sanctions%20%26%20Compliance-2F80ED)](https://alexandria.firecrawl.dev/benchmarks/sanctions-compliance) [![Website](https://img.shields.io/badge/Website-Firecrawl%20Alexandria-2F80ED)](https://alexandria.firecrawl.dev/)
+
 ## KYC / KYB / Customer Risk
 
 - Great Expectations - Data quality gates for KYC feeds. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/great-expectations/great_expectations)
