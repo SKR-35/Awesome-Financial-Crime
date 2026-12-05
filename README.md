@@ -131,6 +131,8 @@ Commercial tools are useful for discovery:
 
 - Firecrawl Alexandria Sanctions & Compliance - Search the OFAC, UN Security Council, UK FCDO and EU sanctions lists through one Firecrawl API key, over MCP, CLI or API, billed per call in Firecrawl credits. [![Website](https://img.shields.io/badge/Website-Sanctions%20%26%20Compliance-2F80ED)](https://alexandria.firecrawl.dev/benchmarks/sanctions-compliance) [![Website](https://img.shields.io/badge/Website-Firecrawl%20Alexandria-2F80ED)](https://alexandria.firecrawl.dev/)
 
+- XMRList AML Check - Free crypto address screening against the OFAC SDN list and the USDT/USDC issuer freeze lists, with direct exposure to flagged addresses, for TRC20, ERC20, BSC and Base; no signup. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://xmrlist.com/tools/aml-check)
+
 ## KYC / KYB / Customer Risk
 
 - Great Expectations - Data quality gates for KYC feeds. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/great-expectations/great_expectations)
