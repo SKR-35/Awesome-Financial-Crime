@@ -40,5 +40,6 @@ jobs:
             --exclude '^https://www\.acams\.org/.*$'
             --exclude '^https://kausate\.com/?$'
             --exclude '^https://www\.sanctionskit\.com/product/api/?$'
+            --exclude '^https://www\.openownership\.org/?$'
             README.md
           fail: true
