@@ -75,6 +75,8 @@ Commercial tools are useful for discovery:
 
 - Whatoblock - IP threat intelligence from a honeypot network. A lookup shows whether an address was observed as a residential or datacenter proxy exit, a Tor exit or a scanner, a network-level signal used in fraud and account-takeover checks; free plan with 5 lookups a day. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://whatoblock.com/)
 
+- secuveri - Swiss identity verification and AML screening API (SECO, EU, UN, OFAC, UK sanctions lists and PEP), with signed results. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://secuveri.com)
+
 ## Transaction Monitoring (AML)
 
 - Apache Flink - Streaming engine for real-time TM pipelines. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/apache/flink)
