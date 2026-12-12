@@ -115,6 +115,8 @@ Commercial tools are useful for discovery:
 
 - Darts - Time-series forecasting and anomaly detection toolkit useful for identifying unusual transaction patterns and behavioral changes. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/unit8co/darts)
 
+- BinAPI24 - BIN lookup API: a card's issuing bank, country, brand, type and prepaid flag from its first 6 to 8 digits. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://binapi24.com/)
+
 ## Sanctions & Screening
 
 - OpenSanctions - Sanctions & PEPs knowledge graph + entity data pipelines. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.opensanctions.org/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/opensanctions/opensanctions)
