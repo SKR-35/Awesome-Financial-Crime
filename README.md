@@ -160,6 +160,8 @@ Commercial tools are useful for discovery:
 
 - Kausate - Real-time KYB API connected to official company registers with global coverage, including reports, shareholders/UBO, financials, original filings with a timestamp and hash and monitoring webhooks. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://kausate.com)
 
+- ProofAge - Identity (KYC) and age verification that checks an ID document from 190+ countries and a live selfie, with liveness detection and face matching, and sends the decision by signed webhook. Integrates through a hosted MCP server, in AI app builders such as Lovable and Bolt, or with server SDKs. SSO, audit logs and white labeling are included, along with a face blocklist, a device blocklist and duplicate detection. Pay as you go: $0.30 per identity verification, no monthly minimum, 500 free verifications. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://proofage.net) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/ProofAge)
+
 ## Beneficial Ownership (UBO) & Corporate Transparency
 
 Tools, datasets and standards for beneficial ownership identification, corporate structure analysis, ownership transparency and enhanced due diligence.
