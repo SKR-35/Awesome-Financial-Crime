@@ -176,6 +176,8 @@ Tools, datasets and standards for beneficial ownership identification, corporate
 
 - GLEIF (Global Legal Entity Identifier Foundation) - Open legal entity reference data and direct and ultimate accounting parent relationships useful for corporate structure analysis; does not directly identify natural-person beneficial owners. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.gleif.org/)
 
+- Chief Index - Open US SEC corporate governance and executive provenance dataset covering 45,722 active and historical CIK/LEI issuers and 37,784 CEO tenures linked directly to Form 8-K, DEF 14A, and Form 4 filings, with an embeddable CEO scorecard tool. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://chiefindex.com/tools/ceo-scorecard) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks)
+
 ## Adverse Media & Negative News Screening
 
 Tools and data sources for identifying financial crime risks through news monitoring, adverse media intelligence and customer due diligence.
