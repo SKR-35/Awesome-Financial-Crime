@@ -119,6 +119,8 @@ Commercial tools are useful for discovery:
 
 - BinAPI24 - BIN lookup API: a card's issuing bank, country, brand, type and prepaid flag from its first 6 to 8 digits. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://binapi24.com/)
 
+- PCI DSS Script Inventory MCP - Open-source Node.js stdio and Streamable HTTP MCP server auditing e-commerce checkout pages for unauthorized third-party skimming scripts/trackers, missing SRI hashes, weak Content-Security-Policy headers, and EOL packages under PCI DSS v4.0.1 Req 6.4.3, 11.6.1, and 12.3.4; runs offline with a free browser sandbox. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://tryouraitools.com/tools/pci-dss-script-auditor/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/xiaomo945/pci-dss-script-inventory-mcp)
+
 ## Sanctions & Screening
 
 - OpenSanctions - Sanctions & PEPs knowledge graph + entity data pipelines. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.opensanctions.org/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/opensanctions/opensanctions)
