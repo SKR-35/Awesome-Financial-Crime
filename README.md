@@ -194,6 +194,8 @@ Tools and data sources for identifying financial crime risks through news monito
 
 - GDELT Project - Open global news and event datasets suitable for investigative research, entity monitoring and NLP-based adverse media analysis. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.gdeltproject.org/)
 
+- Google News Scraper (Apify) - Returns Google News results by query, date range and language (title, link, source, snippet and publication date) as structured JSON. Apify Actor, pay-per-event (Apify free credits apply). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://apify.com/johnvc/GoogleNewsAPI)
+
 ## Case Management & Investigation
 
 - Kibana/Elasticsearch - Query, pivot and visualize alert context. [![Code](https://img.shields.io/badge/Code-Kibana-2DA44E)](https://github.com/elastic/kibana) [![Code](https://img.shields.io/badge/Code-Elasticsearch-2DA44E)](https://github.com/elastic/elasticsearch)
