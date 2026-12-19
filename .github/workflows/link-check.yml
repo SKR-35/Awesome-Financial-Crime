@@ -41,5 +41,6 @@ jobs:
             --exclude '^https://kausate\.com/?$'
             --exclude '^https://www\.sanctionskit\.com/product/api/?$'
             --exclude '^https://www\.openownership\.org/?$'
+            --exclude '^https://www\.nasdaq\.com/products/fintech/surveillance/trade-surveillance/?$'
             README.md
           fail: true
