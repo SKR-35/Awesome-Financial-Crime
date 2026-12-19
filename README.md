@@ -143,6 +143,8 @@ Commercial tools are useful for discovery:
 
 - Sipiteno OFAC Sanctions Screening - Pay-per-call OFAC name screen that an AI agent can run before it pays a counterparty, $0.005 per call via x402 (USDC on Base), no API key or signup; a free preview returns the same result with charged:false. Also available as a remote MCP tool. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://sipiteno.com/sanctions-screening-api) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/Sipi-bot/sipiteno-mcp)
 
+- Data and APIs Sanctions Screening - REST API for name screening against the OFAC, UN, EU and UK sanctions lists and politically exposed persons (PEPs), with fuzzy matching; API key, free plan and paid plans. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://dataandapis.com/apis/sanctions)
+
 ## KYC / KYB / Customer Risk
 
 - Great Expectations - Data quality gates for KYC feeds. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/great-expectations/great_expectations)
