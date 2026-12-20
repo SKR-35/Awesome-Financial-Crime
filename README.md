@@ -168,6 +168,8 @@ Commercial tools are useful for discovery:
 
 - ProofAge - Identity (KYC) and age verification that checks an ID document from 190+ countries and a live selfie, with liveness detection and face matching, and sends the decision by signed webhook. Integrates through a hosted MCP server, in AI app builders such as Lovable and Bolt, or with server SDKs. SSO, audit logs and white labeling are included, along with a face blocklist, a device blocklist and duplicate detection. Pay as you go: $0.30 per identity verification, no monthly minimum, 500 free verifications. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://proofage.net) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/ProofAge)
 
+- Crunchbase Company Scraper (Apify) - Unofficial scraper that returns Crunchbase organization profiles by URL (funding rounds, investors, industries, HQ location, employee range, operating status and rank) as structured JSON, for counterparty and KYB background checks. Apify Actor, pay-per-event (Apify free credits apply). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://apify.com/johnvc/crunchbase-company-api)
+
 ## Beneficial Ownership (UBO) & Corporate Transparency
 
 Tools, datasets and standards for beneficial ownership identification, corporate structure analysis, ownership transparency and enhanced due diligence.
