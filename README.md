@@ -288,6 +288,8 @@ Tools and data sources for identifying financial crime risks through news monito
 
 - AI Fairness 360 (AIF360) - Open-source toolkit for measuring and mitigating bias in machine learning datasets and models, supporting model risk and fairness assessments. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/Trusted-AI/AIF360)
 
+- regf-guard - Deterministic pre-send compliance checks for AI agents in consumer finance (Reg F/FDCPA collections; TILA, Military Lending Act, state APR caps and ECOA/Reg B for lending), each block citing the rule, with reproducible model benchmarks. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/bradyuan/regf-guard)
+
 ## Benchmarks & Datasets
 
 - IEEE-CIS Fraud - Financial transactions fraud dataset (imbalanced). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.kaggle.com/competitions/ieee-fraud-detection)
