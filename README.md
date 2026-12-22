@@ -170,6 +170,8 @@ Commercial tools are useful for discovery:
 
 - Crunchbase Company Scraper (Apify) - Unofficial scraper that returns Crunchbase organization profiles by URL (funding rounds, investors, industries, HQ location, employee range, operating status and rank) as structured JSON, for counterparty and KYB background checks. Apify Actor, pay-per-event (Apify free credits apply). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://apify.com/johnvc/crunchbase-company-api)
 
+- LinkedIn Company Scraper (Apify) - Unofficial scraper that returns public LinkedIn company pages by URL or company name (industry, company size, headquarters, locations, specialties and followers) as structured JSON, for KYB checks that a counterparty's stated profile matches its public footprint. Apify Actor, pay-per-event (Apify free credits apply). [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://apify.com/johnvc/linkedin-company-api)
+
 ## Beneficial Ownership (UBO) & Corporate Transparency
 
 Tools, datasets and standards for beneficial ownership identification, corporate structure analysis, ownership transparency and enhanced due diligence.
