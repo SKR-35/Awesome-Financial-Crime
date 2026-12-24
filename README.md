@@ -145,6 +145,8 @@ Commercial tools are useful for discovery:
 
 - Data and APIs Sanctions Screening - REST API for name screening against the OFAC, UN, EU and UK sanctions lists and politically exposed persons (PEPs), with fuzzy matching; API key, free plan and paid plans. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://dataandapis.com/apis/sanctions)
 
+- sanctions-screen-lite - Small dependency-free Node.js library and CLI that downloads the official EU Consolidated Financial Sanctions List, UK Sanctions List and OFAC SDN files (plus a UN Security Council loader) and fuzzy-matches names across Latin, Cyrillic and Azerbaijani spellings, returning possible matches with list dates and source links; MIT-licensed, with a free web demo that does not store queries. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://loadexport.com/sanctions-check) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/ultratechai/sanctions-screen-lite)
+
 ## KYC / KYB / Customer Risk
 
 - Great Expectations - Data quality gates for KYC feeds. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/great-expectations/great_expectations)
