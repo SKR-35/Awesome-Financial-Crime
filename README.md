@@ -314,6 +314,8 @@ Tools and data sources for identifying financial crime risks through news monito
 
 - VASP Tracker data - Open dataset of VASP/CASP licensing regimes and deadlines in 74 jurisdictions (FATF R.15 implementation, MiCA transitional periods), with the source law or regulator notice on every row; CSV/JSON, CC BY 4.0. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/vasptracker/vasptracker-data) [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://vasptracker.com/)
 
+- Memecoin Crash Dataset - Daily CSV of the largest 24-hour falls of Solana memecoins (price change, volume, pool liquidity, age), logged since December 2026 from public DexScreener lists; it is the worst of each day, not a full count, and a fall is not proof of fraud. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/lasiimov-app/memecoin-crash-dataset) [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://lasiimov.com/rugs/stats)
+
 ## Certifications
 
 ### AML / Financial Crime
