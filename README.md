@@ -152,6 +152,8 @@ Commercial tools are useful for discovery:
 
 - sanctions-screen-lite - Small dependency-free Node.js library and CLI that downloads the official EU Consolidated Financial Sanctions List, UK Sanctions List and OFAC SDN files (plus a UN Security Council loader) and fuzzy-matches names across Latin, Cyrillic and Azerbaijani spellings, returning possible matches with list dates and source links; MIT-licensed, with a free web demo that does not store queries. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://loadexport.com/sanctions-check) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/ultratechai/sanctions-screen-lite)
 
+- LEIE Search by NPI: What It Misses - Guide to the US HHS OIG exclusion list (LEIE) that counts how many records in the public download carry a provider number (NPI) and explains why a name search is also needed. Federal list only. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.9owls.com/guides/leie-search-by-npi/)
+
 ## KYC / KYB / Customer Risk
 
 - Great Expectations - Data quality gates for KYC feeds. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/great-expectations/great_expectations)
