@@ -78,6 +78,7 @@ Commercial tools are useful for discovery:
 - secuveri - Swiss identity verification and AML screening API (SECO, EU, UN, OFAC, UK sanctions lists and PEP), with signed results. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://secuveri.com)
 
 - Iris - Crypto tracing for investigators: from a wallet or a transaction, follows the funds through swaps, bridges and mixers to the wallet or service holding them today, and says whether they can still be frozen; covers Bitcoin, Ethereum and EVM chains, Solana and Tron, with case reports and a drafted freeze request. Free plan with 10 analyses and 2 traces; paid plans from $49/month. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://iriscan.app)
+- [Hadj Studio Sentinel Quant Compliance OS](https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/) - Self-hosted SEC 17a-4, MiFID II RTS 6, and EU DORA compliance and trade-surveillance OS with PostgreSQL 16 WORM audit chains, FORCE RLS ethical walls, and FastAPI wash-trade verification (Commercial).
 
 ## Transaction Monitoring (AML)
 
