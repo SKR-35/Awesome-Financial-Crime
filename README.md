@@ -141,6 +141,8 @@ Commercial tools are useful for discovery:
 
 - XMRList AML Check - Free crypto address screening against the OFAC SDN list and the USDT/USDC issuer freeze lists, with direct exposure to flagged addresses, for TRC20, ERC20, BSC and Base; no signup. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://xmrlist.com/tools/aml-check)
 
+- Open Blockchain AML - Python toolkit for checking wallet addresses against OFAC, EU and UK sanctions lists and reviewing direct counterparties. [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/randomfish-svg/Open-Blockchain-AML)
+
 - Sipiteno OFAC Sanctions Screening - Pay-per-call OFAC name screen that an AI agent can run before it pays a counterparty, $0.005 per call via x402 (USDC on Base), no API key or signup; a free preview returns the same result with charged:false. Also available as a remote MCP tool. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://sipiteno.com/sanctions-screening-api) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/Sipi-bot/sipiteno-mcp)
 
 - Data and APIs Sanctions Screening - REST API for name screening against the OFAC, UN, EU and UK sanctions lists and politically exposed persons (PEPs), with fuzzy matching; API key, free plan and paid plans. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://dataandapis.com/apis/sanctions)
