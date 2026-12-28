@@ -122,6 +122,8 @@ Commercial tools are useful for discovery:
 
 - PCI DSS Script Inventory MCP - Open-source Node.js stdio and Streamable HTTP MCP server auditing e-commerce checkout pages for unauthorized third-party skimming scripts/trackers, missing SRI hashes, weak Content-Security-Policy headers, and EOL packages under PCI DSS v4.0.1 Req 6.4.3, 11.6.1, and 12.3.4; runs offline with a free browser sandbox. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://tryouraitools.com/tools/pci-dss-script-auditor/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/xiaomo945/pci-dss-script-inventory-mcp)
 
+- [Supplier Payment Gate](https://github.com/scaleituk-star/supplier-payment-gate) - Local open-source check for supplier bank-detail change fraud before payment, with PAY, HOLD and DO-NOT-PAY verdicts, callback and Confirmation of Payee evidence binding, and a pasted-message check that never returns PAY.
+
 ## Sanctions & Screening
 
 - OpenSanctions - Sanctions & PEPs knowledge graph + entity data pipelines. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.opensanctions.org/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/opensanctions/opensanctions)
