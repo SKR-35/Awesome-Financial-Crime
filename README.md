@@ -183,6 +183,8 @@ Commercial tools are useful for discovery:
 
 - 86HC - Hong Kong corporate KYB lookup across 3.94M+ Companies Registry entities (Cap. 622) and 6M+ Business Registration records (Cap. 310): 8-digit BRN/UBI verification (IRS W-8BEN-E Foreign TIN), authentic ICRIS filing indexes (Form NAR1, NNC1, ND2A), 7-tier Hong Kong Judiciary litigation and compulsory winding-up records, and 32 statutory regulatory licence registers; free web search and zero-key trial, REST/OpenAPI 3.1.0, and MIT-licensed MCP server. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.86hc.com/en/due-diligence) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/86hc-compliance/hongkong-company-mcp)
 
+- KontragentPro - Russian company and sole-trader KYB by tax ID (INN) or company name: registry status, financial statements, insolvency, enforcement proceedings and state contracts from official registers, plus sanctions-list matches from OpenSanctions, with the source named for each block; REST API with a free key and an MIT-licensed MCP server. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://kontragentpro.ru) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/kontragentpro/kontragentpro-mcp)
+
 ## Beneficial Ownership (UBO) & Corporate Transparency
 
 Tools, datasets and standards for beneficial ownership identification, corporate structure analysis, ownership transparency and enhanced due diligence.
