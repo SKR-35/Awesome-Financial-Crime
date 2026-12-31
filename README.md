@@ -69,6 +69,8 @@ Commercial tools are useful for discovery:
 
 - HullCipher - Sanctioned ships on a live map: what each list calls a ship beside what it broadcasts on AIS, with dated name, MMSI and flag changes, silences, restricted port calls and meetings at sea. Free to browse; paid plans from $50/month. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://hullcipher.com)
 
+- Gangway AIS - Vessel data API for checking what a vessel has done: recorded track, port calls and whether her IMO number is on official sanctions lists. Information, not a compliance determination. Documentation is open to read; API access is agreed with each client. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://gangwayais.com/docs/)
+
 - Nasdaq SMARTS - Trade and market surveillance platform for detecting market manipulation, suspicious trading patterns and cross-market misconduct across multiple asset classes. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.nasdaq.com/products/fintech/surveillance/trade-surveillance)
 
 - Screen100 - Sanctions screening for people and companies against the OFAC and UN Security Council lists, with a 0 to 100 match score and a cited source entry for each hit; free plan with 50 screens a month and API access. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.screen100.com/)
