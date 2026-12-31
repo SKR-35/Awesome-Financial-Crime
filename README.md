@@ -128,6 +128,8 @@ Commercial tools are useful for discovery:
 
 - fraud-eval - Toolkit for evaluating fraud detectors under selective and delayed labels, with counterfactual estimators and attack packs for LLM-based detectors. Pure Python, MIT. ![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/RishabhPande/fraud-eval)
 
+- tirreno - Open-source, self-hosted framework that scores accounts from event data with a rule engine, for detecting online fraud, abuse, account takeover, and fake accounts. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.tirreno.com/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/tirrenotechnologies/tirreno)
+
 ## Sanctions & Screening
 
 - OpenSanctions - Sanctions & PEPs knowledge graph + entity data pipelines. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.opensanctions.org/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/opensanctions/opensanctions)
