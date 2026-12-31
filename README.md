@@ -124,6 +124,8 @@ Commercial tools are useful for discovery:
 
 - [Supplier Payment Gate](https://github.com/scaleituk-star/supplier-payment-gate) - Local open-source check for supplier bank-detail change fraud before payment, with PAY, HOLD and DO-NOT-PAY verdicts, callback and Confirmation of Payee evidence binding, and a pasted-message check that never returns PAY.
 
+- fraud-eval - Toolkit for evaluating fraud detectors under selective and delayed labels, with counterfactual estimators and attack packs for LLM-based detectors. Pure Python, MIT. ![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/RishabhPande/fraud-eval)
+
 ## Sanctions & Screening
 
 - OpenSanctions - Sanctions & PEPs knowledge graph + entity data pipelines. [![Website](https://img.shields.io/badge/Website-Link-2F80ED)](https://www.opensanctions.org/) [![Code](https://img.shields.io/badge/Code-GitHub-2DA44E)](https://github.com/opensanctions/opensanctions)
